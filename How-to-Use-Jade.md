@@ -2,7 +2,7 @@
 
 We use Jade as a node templating engine for our pages at ATTN: Jade produces HTML, supports dynamic code, and supports reusability. 
 
-To learn more about the Jade language and the extent of its capabilities, [go here](http://jade-lang.com/reference/).
+To learn more about the Jade language and the extent of its capabilities, [go here](http://jade-lang.com/reference/). You can also practice through [this jade walkthrough](http://www.learnjade.com/tour/intro/).
 
 ## Set Up
 

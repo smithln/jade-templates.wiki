@@ -6,21 +6,21 @@ To learn more about the Jade language and the extent of its capabilities, [go he
 
 ## Set Up
 
-### Install Jade
+**Install Jade**
 
 `npm install jade`
 or
 `npm install jade --global`
 
-### File Types
+**File Types**
 Files are appended with `.jade`
 
-### Syntax Highlighting
+**Syntax Highlighting**
 Use Atom's Package Manager to install [language-jade](https://atom.io/packages/language-jade)
 
 ## Important Notes
 
-### How to write Jade
+### The basics of writing Jade
 
 The first word in your line is your `<html>` tag. To add an ID or class to a tag, do the following:
 ```
@@ -47,13 +47,39 @@ p
   | because it can.
 ```
 
-Tags are nested using indents
+Elements + Tags are nested using indents, or can utilize what Jade calls Block Expansion. Be careful with text + block expansion.
 ```
-ul
-  li
-  li
-  li
+// indents
+nav
+  ul
+    li
+    li
+
+// block expansion
+div: a.link: p.link__text: Hello World!
 ```
+
+Attributes are added using `()`.
+```
+input(type="text", name="login")
+```
+
+Use Template Includes when adding partials to your markup
+```
+// subscribe-form.jade
+.subscribe-form
+  form(role="form", method="post").subscribe
+    h3 Form Title
+    input(type="text, placeholder="your email"...
+```
+```
+// page.jade
+p I am a page
+include subscribe-form
+```
+
+*Jade also supports variable assignments, sequence + object iterations, conditionals, mixins and much more.*
+
 
 **TODO:** 
 - Stress importance of Semantic Markup

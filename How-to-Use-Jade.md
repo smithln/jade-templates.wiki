@@ -47,7 +47,7 @@ p
   | because it can.
 ```
 
-Elements + Tags are nested using indents, or can utilize what Jade calls Block Expansion. Be careful with text + block expansion.
+Elements + Tags are nested using indents, or can utilize what Jade calls Block Expansion. Be careful with text + block expansion, as a misplaced `:` can attribute text to a tag.
 ```
 // indents
 nav
@@ -56,7 +56,7 @@ nav
     li
 
 // block expansion
-div: a.link: p.link__text: Hello World!
+div: a.link: p.link__text Hello World!
 ```
 
 Attributes are added using `()`.

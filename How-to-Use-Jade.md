@@ -1,6 +1,8 @@
 # Jade Styleguide
 
-We use Jade as a HTML templating engine for our pages at ATTN: To learn more about the Jade language and the extent of its capabilities, [go here](http://jade-lang.com/reference/).
+We use Jade as a node templating engine for our pages at ATTN: Jade produces HTML, supports dynamic code, and supports reusability. 
+
+To learn more about the Jade language and the extent of its capabilities, [go here](http://jade-lang.com/reference/).
 
 ## Set Up
 

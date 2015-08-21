@@ -80,6 +80,22 @@ include subscribe-form
 
 *Jade also supports variable assignments, sequence + object iterations, conditionals, mixins and much more.*
 
+### Interpolation
+
+Jade supports interpolation, which we use for many of our object calls.
+
+**String Interpolation, Escaped**
+```
+div.taxonomy--header 
+  span #{story.issue}
+```
+
+**String Interpolation, Unescaped**
+```
+div.story__body 
+  include partials/message--fb.html
+    !{story.body}
+```
 
 **TODO:** 
 - Stress importance of Semantic Markup

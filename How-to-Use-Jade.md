@@ -97,6 +97,12 @@ div.story__body
     !{story.body}
 ```
 
+**When Using Interpolation w/ element ID's**
+Treat the ID like an attribute
+```
+main.content.page--story.page--story-featured-img(id="story-#{story.id}", ...
+```
+
 **TODO:** 
 - Stress importance of Semantic Markup
 - Less is more

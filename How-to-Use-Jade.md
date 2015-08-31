@@ -4,21 +4,26 @@ We use Jade as a node templating engine for our pages at ATTN: Jade produces HTM
 
 To learn more about the Jade language and the extent of its capabilities, [go here](http://jade-lang.com/reference/). You can also practice writing Jade in [this Jade walkthrough](http://www.learnjade.com/tour/intro/).
 
+The below will help you when writing Jade for [attn.com](http://www.attn.com) templates.
+
 ## Set Up
 
 **Install Jade**
 
-`npm install jade`
-or
-`npm install jade --global`
+```
+npm install jade
+```
 
-**File Types**
+**File Types**  
+
 Files are appended with `.jade`
 
-**Syntax Highlighting**
+**Syntax Highlighting**  
+
 Use Atom's Package Manager to install [language-jade](https://atom.io/packages/language-jade)
 
-**Code Linter**
+**Code Linter**  
+
 Use Atom's Package Manager to install [this Jade Linter](https://atom.io/packages/linter-jade)
 
 ## Important Notes

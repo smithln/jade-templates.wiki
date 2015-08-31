@@ -6,6 +6,12 @@ To learn more about the Jade language and the extent of its capabilities, [go he
 
 The below will help you when writing Jade for [attn.com](http://www.attn.com) templates.
 
+## Table of Contents
+1. [Set Up](set-up)
+2. [Important Notes](important-notes)
+3. [Our Use](our-use)
+    - [Basic Formatting](basic-formatting)
+
 ## Set Up
 
 **Install Jade**

@@ -24,7 +24,7 @@ Use Atom's Package Manager to install [language-jade](https://atom.io/packages/l
 
 **Code Linter**  
 
-Use Atom's Package Manager to install [this Jade Linter](https://atom.io/packages/linter-jade)
+Use Atom's Package Manager to install [linter-jade](https://atom.io/packages/linter-jade)
 
 ## Important Notes
 
@@ -33,4 +33,23 @@ Use Atom's Package Manager to install [this Jade Linter](https://atom.io/package
 - Less is more
 
 ## Our Use
+
+### Basic Formatting  
+When possible, use a minimal approach to formatting. We'll explore a few use-cases later in this document that describe exceptions to this rule. 
+
+This means: 
+- Do not use `div` to specify a `<div>` element. Reference the element by its class or ID only
+- Write class names and ID names using appropriate `.` and `#` notation
+
+```
+//- Bad
+div.wrapper
+  header(class="header--main")
+    a(href="/") Logo
+
+//- Good
+.wrapper
+  header.header--main
+    a(href="/") Logo
+```
 

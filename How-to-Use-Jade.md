@@ -59,3 +59,24 @@ div.wrapper
     a(href="/") Logo
 ```
 
+### Attributes
+When writing attributes, make sure you do the following:
+- List all attributes in alphabetical order
+- List all attributes in a list format for readability, not a long string
+- Use commas to separate attributes
+
+```
+//- Bad
+main(
+data-id="#{story.id}" data-url="/#{story.path}" class=typeof story.image_url !== "undefined" ? "page--story-featured-img" : "" class="content page--story" id="story-#{story.id}"
+)
+
+//- Good
+main(
+  class="content page--story",
+  class=typeof story.image_url !== "undefined" ? "page--story-featured-img" : "",
+  data-id="#{story.id}",
+  data-url="/#{story.path}",
+  id="story-#{story.id}"
+)
+```

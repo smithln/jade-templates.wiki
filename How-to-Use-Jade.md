@@ -47,7 +47,7 @@ This means:
 - Do not use `div` to specify a `<div>` element. Reference the element by its class or ID only
 - Write class names and ID names using appropriate `.` and `#` notation
 
-```
+```jade
 //- Bad
 div.wrapper
   header(class="header--main")
@@ -65,7 +65,7 @@ When writing attributes, make sure you do the following:
 - List all attributes in a list format for readability, not a long string
 - Use commas to separate attributes
 
-```
+```jade
 //- Bad
 main(
 data-id="#{story.id}" data-url="/#{story.path}" class=typeof story.image_url !== "undefined" ? "page--story-featured-img" : "" class="content page--story" id="story-#{story.id}"
